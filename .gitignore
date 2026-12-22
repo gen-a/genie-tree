@@ -1,0 +1,9 @@
+/vendor/
+.phpunit.cache/
+.phpunit.result.cache
+/.cache/
+/.phpunit.cache/
+/.vscode/
+.env
+.env.*
+!.env.example
